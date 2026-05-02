@@ -1,1 +1,4 @@
-# Smart-Assignments
+# DeadlineDash
+
+Initial repository for the DeadlineDash project.
+
